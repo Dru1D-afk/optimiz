@@ -1,0 +1,21 @@
+:root {
+   --white: white;
+   --black: black;
+   --black2: #1E1C1A;
+   --white2: #F0EFEB;
+}
+.darkstyle {
+    --white: black;
+   --black: white;
+   --black2: #F0EFEB;
+   --white2: #1E1C1A;
+}
+.gg{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--white2);
+    color: var(--black2);
+}
